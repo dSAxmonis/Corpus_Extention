@@ -1,7 +1,7 @@
 # Corpus Chrome Extension
 
 Save pages, selected text, and images to your Corpus dashboard — without opening the web app.
-![Corpus Banner](assets/banner.png)
+![Corpus Banner](assets/banner2.png)
 
 ## 🌟 Features & Walkthrough
 
