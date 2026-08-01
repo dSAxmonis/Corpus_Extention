@@ -1,15 +1,44 @@
 # Corpus Chrome Extension
 
 Save pages, selected text, and images to your Corpus dashboard — without opening the web app.
+![Corpus Banner](assets/banner.png)
 
-## Features
+## 🌟 Features & Walkthrough
 
-- **Sign up / log in once** — stays logged in for 30 days
-- **Save current page** — click the extension icon → "Save this page"
-- **Right-click saves:**
-  - Page → "Save page to Corpus"
-  - Selected text → "Save selection to Corpus"
-  - Image → "Save image to Corpus"
+### 1. 🔑 Sign in / Sign up once
+Stays logged in for 30 days across browser restarts so you can clip seamlessly.
+
+![Sign in & Auth](assets/auth.png)
+
+---
+
+### 2. 🔗 Save page link
+Right-click anywhere on a webpage to instantly clip and save the link directly to your Corpus dashboard.
+
+![Save Page Context Menu](assets/save-page.png)
+
+---
+
+### 3. 📝 Save text note
+Highlight any snippet of text on a page and right-click to save it as a note in your workspace.
+
+![Save Selected Text](assets/save-text.png)
+
+---
+
+### 4. 🖼️ Save image
+Right-click on any image on the web to clip and send it directly to Corpus.
+
+![Save Image](assets/save-image.png)
+
+---
+
+### 5. ⚡ One-click saving
+Click the extension icon in your browser toolbar to save the current page title and URL immediately.
+
+![Extension Popup](assets/popup.png)
+
+---
 
 ## Install (development)
 
