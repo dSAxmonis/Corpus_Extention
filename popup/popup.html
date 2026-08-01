@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=320" />
+  <title>Corpus</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Logged out -->
+    <div id="auth-view" class="hidden">
+      <header>
+        <h1>corpus.</h1>
+        <p class="subtitle">Save anything to your dashboard</p>
+      </header>
+
+      <div class="tabs">
+        <button type="button" class="tab active" data-tab="login">Sign in</button>
+        <button type="button" class="tab" data-tab="signup">Sign up</button>
+      </div>
+
+      <form id="login-form" class="panel">
+        <label>Email</label>
+        <input type="email" id="login-email" required placeholder="you@example.com" />
+        <label>Password</label>
+        <input type="password" id="login-password" required placeholder="••••••••" />
+        <button type="submit" class="btn primary">Sign in</button>
+      </form>
+
+      <form id="signup-form" class="panel hidden">
+        <label>Name</label>
+        <input type="text" id="signup-name" required placeholder="Your name" />
+        <label>Email</label>
+        <input type="email" id="signup-email" required placeholder="you@example.com" />
+        <label>Password</label>
+        <input type="password" id="signup-password" required minlength="6" placeholder="min. 6 characters" />
+        <button type="submit" class="btn primary">Create account</button>
+      </form>
+
+      <p id="auth-error" class="error hidden"></p>
+    </div>
+
+    <!-- Logged in -->
+    <div id="main-view" class="hidden">
+      <header>
+        <h1>corpus.</h1>
+        <p class="subtitle" id="user-greeting">Hello</p>
+      </header>
+
+      <div class="credits-box">
+        <span class="credits-label">Credits left</span>
+        <span class="credits-value" id="credits">—</span>
+      </div>
+
+      <button type="button" id="save-page-btn" class="btn primary">Save this page</button>
+
+      <p class="hint">Or right-click any page, text, or image → <strong>Save to Corpus</strong></p>
+
+      <p id="status" class="status hidden"></p>
+
+      <details class="settings">
+        <summary>Settings</summary>
+        <label>API URL</label>
+        <input type="url" id="api-url" placeholder="http://localhost:5001/api" />
+        <button type="button" id="save-api-btn" class="btn small">Save API URL</button>
+      </details>
+
+      <button type="button" id="logout-btn" class="btn ghost">Log out</button>
+    </div>
+
+    <div id="loading-view">
+      <p>Loading…</p>
+    </div>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
